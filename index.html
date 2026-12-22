@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#1E2D40">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
 <title>내가 뽑은 10종목</title>
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -289,15 +292,17 @@ select:focus-visible,.tab:focus-visible,[role="button"]:focus-visible,a:focus-vi
   </div>
   <div id="content"></div>
   <footer class="foot">
-    <p>출처: Npay 증권 투자자 동향 (KRX 기준) · 평일 20:15 자동 업데이트</p>
+    <p>출처: Npay 증권 투자자 동향 (KRX 기준) · 평일 20:30 자동 업데이트</p>
     <p class="disc">지분·유통주식: FnGuide 기업현황(주주구분 현황 · 유동주식수/비율) · DART 지분공시 · 2026.12.21 기준</p>
     <p class="disc">추정 금액 = 해당 거래일 정규장 종가 × 순매매량 (참고용). 투자 판단 전 원 출처를 확인해 주세요.</p>
     <p class="ask"><a href="prompt:10종목 수급 미니앱 지금 최신 확정치로 업데이트해 줘">최신 수급 바로 요청</a></p>
   </footer>
 </main>
 
-<script src="ownership.js"></script>
-<script src="data.js"></script>
+<script>
+document.write('<script src="ownership.js?v=' + Date.now() + '"><\/script>');
+document.write('<script src="data.js?v=' + Date.now() + '"><\/script>');
+</script>
 <script>
 (function () {
   'use strict';
